@@ -1,0 +1,32 @@
+# requirements.txt
+
+# Core framework
+streamlit>=1.28.0
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# AI and ML
+openai-agents
+google-generativeai>=0.3.0
+chromadb>=0.4.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Agents framework (assuming it's available via pip or custom installation)
+# agents  # Install according to your agents library documentation
+
+# Google Sheets integration
+gspread>=5.10.0
+oauth2client>=4.1.3
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+uuid
+
+# Development and monitoring
+asyncio-mqtt>=0.11.0  # If needed for async operations
+
+# Optional: For enhanced web search (if implementing internet search)
+# beautifulsoup4>=4.12.0
+# selenium>=4.15.0
